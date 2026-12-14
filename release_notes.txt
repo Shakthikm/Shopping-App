@@ -1,0 +1,6 @@
+Shopping Application Release 1.0
+
+Features:
+1. Product listing
+2. Payment module
+3. Basic checkout
